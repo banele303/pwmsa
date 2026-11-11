@@ -48,7 +48,7 @@ const KB: Array<{ patterns: RegExp[]; answer: string }> = [
   {
     patterns: [/committee|member|leadership|nwc|national working|convenor|ceo/i],
     answer:
-      "PWMSA's **National Working Committee** includes:\n\n👩 **Angie Motshega** — National Convenor\n👩 **Zingiswa Losi** — National Convenor\n👩 **Me Getrude Mtsweni** — National Working Committee\n👩 **Ms. Lulama Nare** — National Working Committee\n👩 **Vuyiwe Hani** — National Working Committee\n👩 **Sylvia Maphala** — National Working Committee\n👩 **Thandie Shongwe** — National Working Committee\n👩 **Sophia Hlonipha Sikhosana** — Communications Officer\n👩 **Nel Bickermore** — National Working Committee\n\nLearn more at [/committee](/committee).",
+      "PWMSA's **National Working Committee** includes:\n\n👩 **Angie Motshega** — National Convenor\n👩 **Zingiswa Losi** — National Convenor\n👩 **Getrude Mtsweni** — National Working Committee\n👩 **Ms. Lulama Nare** — National Working Committee\n👩 **Vuyiwe Hani** — National Working Committee\n👩 **Sylvia Maphala** — National Working Committee\n👩 **Thandie Shongwe** — National Working Committee\n👩 **Sophia Hlonipha Sikhosana** — Communications Officer\n👩 **Nel Bickermore** — National Working Committee\n\nLearn more at [/committee](/committee).",
   },
   {
     patterns: [/angie|motshega/i],
@@ -63,7 +63,7 @@ const KB: Array<{ patterns: RegExp[]; answer: string }> = [
   {
     patterns: [/getrude|gertrude|mtsweni|mtsheni|mtswene/i],
     answer:
-      "**Me Getrude Mtsweni** is a member of the National Working Committee of PWMSA, leading grassroots community mobilisation and enterprise development portfolios.",
+      "**Getrude Mtsweni** is a member of the National Working Committee of PWMSA, leading grassroots community mobilisation and enterprise development portfolios.",
   },
   {
     patterns: [/lulama|alulama|nare/i],
@@ -106,9 +106,9 @@ const KB: Array<{ patterns: RegExp[]; answer: string }> = [
       "We welcome partners from all sectors! PWMSA offers **4 partnership types**:\n\n🏢 **Corporate & Business** — brand visibility, BBBEE recognition\n🏛️ **Government & Institutional** — joint programmes, grassroots reach\n❤️ **NGO & Civil Society** — coalition membership, shared campaigns\n💰 **Donor & Funding** — named recognition, tax certificates\n\nSubmit an enquiry at [/partner](/partner) — our team responds within 3 business days.",
   },
   {
-    patterns: [/news|statement|press|media|release|article|update|newsletter/i],
+    patterns: [/news|statement|press|media|release|article|update|newsletter|election|metro|coalition/i],
     answer:
-      "Stay up to date with PWMSA's latest dispatches at [/news](/news). Recent highlights:\n\n• **Communications, Advocacy & Organisational Update (Aug–Oct 2026)** — Marking 20 years since Bloemfontein & 70 years since 1956\n• **Fund the GBV Disaster Response** — Urgent submission to National Treasury\n• **Retrenchments Are a Gender Issue** — Protecting women's livelihoods\n• **Women's Parliament 2026** — CEO Lulama Nare tables landmark declaration report in Kimberley\n• **GBVF Emergency Action** — Demanding accountability for Ekurhuleni victims\n• **Youth Empowerment** — Ms Phumelela Zigoxo at national youth forum",
+      "Stay up to date with PWMSA's latest dispatches at [/news](/news). Recent highlights:\n\n• **NO MORE HORSE-TRADING (09 November 2026)** — PWMSA sets non-negotiable terms for 2026 hung metros\n• **Communications, Advocacy & Organisational Update (Aug–Oct 2026)** — 5-page official quarterly report\n• **Fast-Fashion Retrenchments Video Dispatch** — Textile workers protest job losses caused by low-cost imports\n• **IFP Presidential Roundtable** — Alliance over guardianship on GBVF\n• **MQA Colloquium** — Gender-responsive skills planning in mining\n• **Fund the GBV Disaster Response** — Submission to National Treasury",
   },
   {
     patterns: [/province|provincial|gauteng|western cape|kwazulu|eastern cape|limpopo|mpumalanga|north west|free state|northern cape/i],

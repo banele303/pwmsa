@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "National Leadership & Committee | PWMSA Governance",
     description:
-      "Profiles and portfolios of Angie Motshega, Zingiswa Losi, Me Getrude Mtsweni, Ms. Lulama Nare, Vuyiwe Hani, Sylvia Maphala, Thandie Shongwe, Sophia Hlonipha Sikhosana, Nel Bickermore, and provincial structures.",
+      "Profiles and portfolios of Angie Motshega, Zingiswa Losi, Getrude Mtsweni, Ms. Lulama Nare, Vuyiwe Hani, Sylvia Maphala, Thandie Shongwe, Sophia Hlonipha Sikhosana, Nel Bickermore, and provincial structures.",
     images: [
       {
         url: "https://pwmsa.org.za/wp-content/uploads/pwmsa-ab1.jpg",
@@ -83,12 +83,12 @@ const nationalLeaders = [
     experience: "Former Chapter 9 Commissioner, executive leader in public-sector governance, PFMA financial management, and socio-economic development.",
   },
   {
-    name: "Me Getrude Mtsweni",
+    name: "Getrude Mtsweni",
     role: "National Working Committee",
     badge: "Portfolio Lead",
     image: "/images/committee/getrude-mtsweni.jpg",
     imagePosition: "object-top",
-    bio: "Me Getrude Mtsweni is a pivotal member of the National Working Committee, leading community mobilisation and enterprise development portfolios. She has been instrumental in conceptualising and executing the Women's Enterprise Incubator in Mpumalanga and building rapid response GBV networks.",
+    bio: "Getrude Mtsweni is a pivotal member of the National Working Committee, leading community mobilisation and enterprise development portfolios. She has been instrumental in conceptualising and executing the Women's Enterprise Incubator in Mpumalanga and building rapid response GBV networks.",
     responsibilities: [
       "National portfolio lead for the Women's Economic Empowerment Fund.",
       "Coordinating provincial field operations and township community dialogues.",
