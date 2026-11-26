@@ -108,7 +108,7 @@ const KB: Array<{ patterns: RegExp[]; answer: string }> = [
   {
     patterns: [/news|statement|press|media|release|article|update|newsletter|election|metro|coalition/i],
     answer:
-      "Stay up to date with PWMSA's latest dispatches at [/news](/news). Recent highlights:\n\n• **NO MORE HORSE-TRADING (09 November 2026)** — PWMSA sets non-negotiable terms for 2026 hung metros\n• **Communications, Advocacy & Organisational Update (Aug–Oct 2026)** — 5-page official quarterly report\n• **Fast-Fashion Retrenchments Video Dispatch** — Textile workers protest job losses caused by low-cost imports\n• **IFP Presidential Roundtable** — Alliance over guardianship on GBVF\n• **MQA Colloquium** — Gender-responsive skills planning in mining\n• **Fund the GBV Disaster Response** — Submission to National Treasury",
+      "Stay up to date with PWMSA's latest dispatches at [/news](/news). Recent highlights:\n\n• **16 DAYS OF ACTIVISM (26 November 2026)** — The Struggle Continues, The Time for Action Is Now\n• **NO MORE HORSE-TRADING (09 November 2026)** — PWMSA sets non-negotiable terms for 2026 hung metros\n• **Communications, Advocacy & Organisational Update (Aug–Oct 2026)** — 5-page official quarterly report\n• **Fast-Fashion Retrenchments Video Dispatch** — Textile workers protest job losses caused by low-cost imports\n• **IFP Presidential Roundtable** — Alliance over guardianship on GBVF\n• **MQA Colloquium** — Gender-responsive skills planning in mining\n• **Fund the GBV Disaster Response** — Submission to National Treasury",
   },
   {
     patterns: [/province|provincial|gauteng|western cape|kwazulu|eastern cape|limpopo|mpumalanga|north west|free state|northern cape/i],

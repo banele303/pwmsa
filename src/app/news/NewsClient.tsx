@@ -45,6 +45,7 @@ export interface Article {
   readTime: string;
   author: string;
   image: string;
+  imageFit?: "cover" | "contain";
   video?: string;
   tags?: string[];
   featured?: boolean;
@@ -52,6 +53,31 @@ export interface Article {
 }
 
 export const articlesCollection: Article[] = [
+  {
+    slug: "16-days-of-activism-the-struggle-continues",
+    title: "16 DAYS OF ACTIVISM: The Struggle Continues — The Time for Action Is Now",
+    subtitle: "Fund, Measure and Protect — Every Rand Must Protect a Life",
+    excerpt:
+      "Gender-Based Violence and Femicide (GBVF) is not merely a social challenge. It is a national crisis, a violation of human rights and a direct threat to our democracy, equality and constitutional promise.",
+    fullContent:
+      "16 DAYS OF ACTIVISM\nTHE STRUGGLE CONTINUES\nTHE TIME FOR ACTION IS NOW\n\nGender-Based Violence and Femicide (GBVF) is not merely a social challenge. It is a national crisis, a violation of human rights and a direct threat to our democracy, equality and constitutional promise.\n\nAs the Progressive Women’s Movement of South Africa (PWMSA), we enter these 16 Days of Activism with a clear and uncompromising message: No woman, no girl, no child and no person should live in fear of violence.\n\nWe cannot continue to commemorate the lives lost while failing to confront the systems, institutions and social attitudes that enable violence to persist. We cannot speak of freedom while women remain imprisoned by fear in their homes, workplaces, communities and public spaces. Our struggle against GBVF must go beyond awareness. It demands accountability, adequate funding, effective justice, survivor-centred services, prevention and the dismantling of the structural inequalities that perpetuate violence.\n\nPWMSA calls on government, business, civil society, traditional and community leadership, men and boys, and every citizen to move from statements of solidarity to measurable action.\n\nUnder the spirit of Letsema, we must stand together across race, class and gender to challenge patriarchy, confront harmful social norms and build a society where dignity, safety and equality are non-negotiable.\n\nThe 16 Days of Activism must not be 16 days of promises. It must be a renewed commitment to a lifetime of action. Let us unite our voices, strengthen our resolve and demand a South Africa where every woman and girl can live, work, lead and thrive without fear.\n\nThe struggle against GBVF is a collective responsibility. The time for action is now.\n\nProgressive Women’s Movement of South Africa (PWMSA)",
+    category: "Official Statement",
+    categoryColor: "bg-red-100 text-red-800 border-red-200",
+    date: "26 November 2026",
+    readTime: "3 min read",
+    author: "Progressive Women's Movement of South Africa (PWMSA)",
+    image: "/images/news/16-days-of-activism-2026.jpg",
+    imageFit: "contain",
+    tags: [
+      "#16DaysOfActivism",
+      "#EndGBVF",
+      "#Letsema",
+      "#FundMeasureProtect",
+      "#TheTimeForActionIsNow",
+      "#PWMSA",
+    ],
+    featured: false,
+  },
   {
     slug: "no-more-horse-trading-terms-2026-hung-metros",
     title: "NO MORE HORSE-TRADING: PWMSA Sets Non-Negotiable Terms for 2026 Hung Metros",
@@ -344,7 +370,9 @@ export default function NewsClient() {
   const [activeArticle, setActiveArticle] = useState<Article | null>(null);
   const [copiedSlug, setCopiedSlug] = useState(false);
 
-  const featured = articlesCollection[0];
+  const featured =
+    articlesCollection.find((art) => art.isSpecialPublication) ??
+    articlesCollection[0];
 
   const filteredArticles = useMemo(() => {
     return articlesCollection.filter((art) => {
@@ -622,12 +650,18 @@ export default function NewsClient() {
                   className="bg-white rounded-2xl overflow-hidden border border-amber-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group cursor-pointer"
                 >
                   <div>
-                    <div className="relative aspect-video overflow-hidden bg-gray-100">
+                    <div
+                      className={`relative aspect-video overflow-hidden ${
+                        art.imageFit === "contain" ? "bg-[#173f20]" : "bg-gray-100"
+                      }`}
+                    >
                       <Image
                         src={art.image}
                         alt={art.title}
                         fill
-                        className="object-cover group-hover:scale-105 transition-transform duration-500"
+                        className={`${
+                          art.imageFit === "contain" ? "object-contain" : "object-cover"
+                        } group-hover:scale-105 transition-transform duration-500`}
                         sizes="(max-width: 768px) 100vw, 33vw"
                       />
                       <div className="absolute top-3 left-3">
@@ -805,6 +839,16 @@ export default function NewsClient() {
                         </span>
                         <span>Source: PWMSA Labour Desk Archive</span>
                       </div>
+                    </div>
+                  ) : activeArticle.imageFit === "contain" ? (
+                    <div className="rounded-2xl overflow-hidden shadow-md bg-[#173f20] flex items-center justify-center p-2 sm:p-4">
+                      <Image
+                        src={activeArticle.image}
+                        alt={activeArticle.title}
+                        width={820}
+                        height={1024}
+                        className="w-auto max-h-[620px] h-auto object-contain rounded-xl"
+                      />
                     </div>
                   ) : (
                     <div className="relative aspect-video w-full rounded-2xl overflow-hidden shadow-md">
