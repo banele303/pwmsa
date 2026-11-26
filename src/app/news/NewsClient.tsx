@@ -229,11 +229,11 @@ export const articlesCollection: Article[] = [
   },
   {
     slug: "soweto-gbvf-march-dispatch",
-    title: "Soweto Communities March for Justice Led by GP-PWMSA Coordinator Mopipone",
+    title: "Soweto Communities March for Justice Led by GP-PWMSA Coordinator Moipone",
     excerpt:
       "Over 1,200 women, mothers, and community activists assembled in Soweto to protest systemic delays in sexual assault investigations, demanding justice after a church minister was implicated in the assault of a minor.",
     fullContent:
-      "Marchers carried banners through central Soweto before handing over a memorandum to police leadership. GP-PWMSA Coordinator Mopipone declared that communities will no longer permit religious or traditional authority to shield perpetrators from the full might of criminal law.",
+      "Marchers carried banners through central Soweto before handing over a memorandum to police leadership. GP-PWMSA Coordinator Moipone declared that communities will no longer permit religious or traditional authority to shield perpetrators from the full might of criminal law.",
     category: "Campaign Dispatch",
     categoryColor: "bg-amber-100 text-amber-800 border-amber-200",
     date: "14 July 2026",

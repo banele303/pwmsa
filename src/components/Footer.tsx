@@ -20,20 +20,25 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Brand column */}
           <div className="lg:col-span-1">
-            <div className="flex items-center gap-4 mb-5">
-              <Image
-                src="https://pwmsa.org.za/wp-content/uploads/2026/08/symbol@2x.png"
-                alt="PWMSA Logo"
-                width={72}
-                height={86}
-                className="h-16 sm:h-20 w-auto object-contain brightness-200 drop-shadow-md"
-              />
-              <div>
-                <span className="text-2xl sm:text-3xl font-black text-[#e8ce52] tracking-tight block">PWMSA</span>
-                <span className="text-xs text-gray-400 font-semibold uppercase tracking-wider block">Est. 2006</span>
-              </div>
+            <div className="mb-5">
+              <Link
+                href="/"
+                className="inline-block bg-white rounded-xl p-3 shadow-md hover:shadow-lg transition-shadow"
+                aria-label="PWMSA Home"
+              >
+                <Image
+                  src="/logo.png"
+                  alt="PWMSA 20 Years Anniversary Logo"
+                  width={821}
+                  height={820}
+                  className="w-36 sm:w-40 h-auto object-contain"
+                />
+              </Link>
             </div>
-            <p className="text-gray-400 text-sm leading-relaxed mb-4">
+            <p className="text-xs text-[#e8ce52] font-semibold uppercase tracking-wider mb-1">
+              Est. 2006 · 20 Years Anniversary
+            </p>
+            <p className="text-gray-400 text-sm leading-relaxed mb-3">
               Progressive Women&apos;s Movement of South Africa
             </p>
             <p className="text-[#e8ce52] italic text-sm font-medium">

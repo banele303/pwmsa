@@ -37,13 +37,13 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-24">
           {/* Logo */}
-          <Link href="/" className="flex items-center group py-2" aria-label="PWMSA Home">
+          <Link href="/" className="flex items-center group py-2 shrink-0" aria-label="PWMSA Home">
             <Image
-              src="https://pwmsa.org.za/wp-content/uploads/2026/08/symbol@2x.png"
-              alt="PWMSA Logo"
-              width={76}
-              height={90}
-              className="h-18 sm:h-20 w-auto object-contain transition-transform duration-300 group-hover:scale-105 drop-shadow-md"
+              src="/logo-mark.png"
+              alt="PWMSA 20 Years Anniversary Logo"
+              width={813}
+              height={688}
+              className="h-16 sm:h-[74px] w-auto object-contain transition-transform duration-300 group-hover:scale-105"
               priority
             />
           </Link>

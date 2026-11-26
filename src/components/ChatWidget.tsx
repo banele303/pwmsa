@@ -43,7 +43,7 @@ const KB: Array<{ patterns: RegExp[]; answer: string }> = [
   {
     patterns: [/campaign|march|event|protest|action|clean.?up|jukskei|soweto/i],
     answer:
-      "PWMSA runs several active campaigns:\n\n🌊 **Jukskei River Clean-up** — Environmental justice in Alexander, Gauteng\n✊ **GBVF March in Soweto** — Led by GP-PWMSA Coordinator Mopipone\n💼 **Enterprise Development in Mpumalanga** — Empowering women entrepreneurs\n🏛️ **Women's Parliament 2026** — CEO presented Declaration Report in Northern Cape\n👩‍🎓 **Youth Representation Programme** — Led by Ms Phumelela Zigoxo\n⚖️ **Justice Advocacy** — Holding perpetrators and institutions accountable\n\nView all campaigns at [/campaigns](/campaigns).",
+      "PWMSA runs several active campaigns:\n\n🌊 **Jukskei River Clean-up** — Environmental justice in Alexander, Gauteng\n✊ **GBVF March in Soweto** — Led by GP-PWMSA Coordinator Moipone\n💼 **Enterprise Development in Mpumalanga** — Empowering women entrepreneurs\n🏛️ **Women's Parliament 2026** — CEO presented Declaration Report in Northern Cape\n👩‍🎓 **Youth Representation Programme** — Led by Ms Phumelela Zigoxo\n⚖️ **Justice Advocacy** — Holding perpetrators and institutions accountable\n\nView all campaigns at [/campaigns](/campaigns).",
   },
   {
     patterns: [/committee|member|leadership|nwc|national working|convenor|ceo/i],

@@ -56,7 +56,7 @@ const provincialDesks = [
   {
     province: "Gauteng",
     location: "Johannesburg Central & Soweto Hub",
-    coordinator: "Coordinator Mopipone",
+    coordinator: "Coordinator Moipone",
     phone: "+27 79 554 4302",
     email: "communications@pwmsa.org.za",
   },

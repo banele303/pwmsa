@@ -28,10 +28,10 @@ export const metadata: Metadata = {
       "Comprehensive programmatic roadmap advancing women's rights, emancipation, and economic autonomy in South Africa.",
     images: [
       {
-        url: "https://pwmsa.org.za/wp-content/uploads/2026/08/symbol@2x.png",
-        width: 1200,
-        height: 630,
-        alt: "PWMSA Strategic Pillars",
+        url: "/logo.png",
+        width: 821,
+        height: 820,
+        alt: "PWMSA 20 Years Anniversary Logo",
       },
     ],
   },

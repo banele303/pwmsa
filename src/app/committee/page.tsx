@@ -177,7 +177,7 @@ const nationalLeaders = [
 const provincialDirectory = [
   {
     province: "Gauteng",
-    coordinator: "Mopipone & Provincial Committee",
+    coordinator: "Moipone & Provincial Committee",
     hub: "Johannesburg & Soweto",
     email: "communications@pwmsa.org.za",
     focus: "GBVF court monitoring, Jukskei River eco-justice, township women in business.",

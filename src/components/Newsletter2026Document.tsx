@@ -20,17 +20,14 @@ export default function Newsletter2026Document({
       <div>
         {/* Top Header */}
         <div className="text-center space-y-2">
-          <div className="flex flex-col items-center justify-center">
+          <div className="flex flex-col items-center justify-center mb-1">
             <Image
               src="/logo.png"
-              alt="PWMSA Logo"
-              width={70}
-              height={70}
-              className="object-contain"
+              alt="PWMSA 20 Years Anniversary Logo"
+              width={821}
+              height={820}
+              className="w-28 sm:w-36 h-auto object-contain"
             />
-            <span className="text-[11px] font-bold text-gray-700 tracking-wider mt-1 font-sans">
-              PWMSA
-            </span>
           </div>
 
           <p className="text-xs sm:text-sm text-gray-700 italic tracking-wide">

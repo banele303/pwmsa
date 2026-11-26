@@ -68,7 +68,7 @@ const campaignsDetailed = [
   {
     id: "soweto-gbvf-march",
     title: "Soweto March Against GBVF & Judicial Impunity",
-    lead: "Led by GP-PWMSA Coordinator Mopipone & Community Frontlines",
+    lead: "Led by GP-PWMSA Coordinator Moipone & Community Frontlines",
     category: "GBVF Eradication",
     location: "Soweto, Johannesburg, Gauteng",
     date: "July 2026 / Ongoing Monitoring",
@@ -78,14 +78,14 @@ const campaignsDetailed = [
     problemStatement:
       "A surge in horrific sexual violence cases—including the assault of young girls by individuals in positions of religious and community trust—revealed catastrophic delays in SAPS dockets, missing evidence, and insensitive victim handling.",
     ourAction:
-      "Led by GP-PWMSA Provincial Coordinator Mopipone, hundreds of women marched to local police stations and the magistrates court, demanding immediate arrest of suspects, specialized prosecutors for domestic violence courts, and strict bail denials for repeat offenders. PWMSA provides pro-bono legal liaison and trauma counseling for the victim's family.",
+      "Led by GP-PWMSA Provincial Coordinator Moipone, hundreds of women marched to local police stations and the magistrates court, demanding immediate arrest of suspects, specialized prosecutors for domestic violence courts, and strict bail denials for repeat offenders. PWMSA provides pro-bono legal liaison and trauma counseling for the victim's family.",
     keyOutcomes: [
       "Over 1,200 marchers mobilised through the streets of Soweto in disciplined protest.",
       "Delivered a formal Memorandum of Demands to the Gauteng Police Commissioner.",
       "Established the Soweto Court Monitoring Desk tracking 14 high-profile GBV dockets.",
       "Provided continuous psychological and legal support to 28 survivor families.",
     ],
-    coordinator: "Coordinator Mopipone (GP-PWMSA)",
+    coordinator: "Coordinator Moipone (GP-PWMSA)",
   },
   {
     id: "mpumalanga-enterprise",
